@@ -1,0 +1,310 @@
+:root {
+  background: #faf9f5;
+  --surface: white;
+  --line: #dedfd6;
+}
+.welcome {
+  background:
+    linear-gradient(
+      90deg,
+      #143c30 0%,
+      #143c30 32%,
+      #143c30cc 44%,
+      transparent 72%
+    ),
+    url(/images/community-handoff.webp) right 44% / 65% auto no-repeat,
+    #143c30;
+  color: white;
+  padding: 44px 5%;
+  border-radius: 22px;
+}
+.welcome small,
+.rtitle a,
+.rail button,
+.place,
+.picture span,
+.welcome form,
+.lineitem,
+.panel form,
+.rtitle {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.welcome small,
+.panel small {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  color: #f5d49d;
+}
+.welcome h1,
+.panel h1,
+.rtitle h2 {
+  font-family: "Playfair Hero", Georgia, serif;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+  margin: 0;
+  font-weight: 700;
+}
+.welcome h1 {
+  font-size: clamp(42px, 5.2vw, 76px);
+  margin: 17px 0 29px;
+  color: white;
+}
+.welcome em {
+  color: #f6ce89;
+}
+.welcome form {
+  max-width: 465px;
+  background: white;
+  color: #43554c;
+  padding: 6px 6px 6px 16px;
+  border-radius: 13px;
+}
+.welcome input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  background: white;
+  padding: 5px;
+}
+.welcome button,
+.rail button[aria-pressed="true"] {
+  background: #20523f;
+  color: white;
+  border-color: #20523f;
+}
+.rail {
+  display: flex;
+  overflow: auto;
+  gap: 9px;
+  padding: 4px 0;
+  margin: 22px 0 30px;
+}
+.rail button {
+  white-space: nowrap;
+  border-radius: 30px;
+  font-size: 14px;
+  padding: 10px 16px;
+  min-height: 42px;
+}
+.rtitle {
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+.rtitle h2 {
+  font-size: 34px;
+  margin-right: auto;
+}
+.rtitle select,
+.rtitle input,
+.panel form input,
+.panel form select {
+  width: auto;
+  max-width: 100%;
+  min-height: 40px;
+  font-size: 14px;
+}
+.rtitle a {
+  text-decoration: none;
+  font-size: 14px;
+  margin-left: 10px;
+}
+.goods {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px 20px;
+}
+.goods article {
+  position: relative;
+}
+.goods a {
+  text-decoration: none;
+  display: block;
+}
+.picture {
+  aspect-ratio: 1.28;
+  background: #efeee9;
+  display: grid;
+  place-items: center;
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+}
+.picture img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+.goods a:hover img {
+  transform: scale(1.045);
+}
+.picture span {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  background: #173629;
+  color: white;
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+.favorite {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+}
+.favorite button,
+.favorite a {
+  display: grid;
+  place-items: center;
+  background: white;
+  width: 36px;
+  height: 36px;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: #173629;
+}
+.goods h3,
+.panel h3 {
+  font: 600 17px/1.35 system-ui;
+  margin: 12px 0 4px;
+  color: #202a24;
+  overflow-wrap: anywhere;
+}
+.goods strong {
+  font-size: 19px;
+}
+.place,
+.lineitem {
+  color: #626f67;
+  font-size: 14px;
+  font-weight: 400;
+}
+.place {
+  gap: 5px;
+  margin-top: 4px;
+}
+.panel small {
+  color: #726543;
+}
+.panel h1 {
+  font-size: 48px;
+  margin-top: 8px;
+}
+.panel .rtitle {
+  justify-content: space-between;
+}
+.lineitem {
+  background: white;
+  border: 1px solid var(--line);
+  padding: 17px;
+  border-radius: 14px;
+  margin-top: 12px;
+  gap: 17px;
+  flex-wrap: wrap;
+}
+.lineitem img {
+  width: 72px;
+  height: 64px;
+  border-radius: 9px;
+  object-fit: cover;
+}
+.lineitem > div {
+  margin-right: auto;
+  overflow-wrap: anywhere;
+}
+.lineitem h3 {
+  margin-top: 0;
+}
+.panel form {
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.panel button {
+  font-size: 14px;
+}
+@media (max-width: 950px) {
+  .goods {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .welcome {
+    background-size: cover, cover;
+  }
+  .welcome form {
+    max-width: 365px;
+  }
+}
+@media (max-width: 700px) {
+  .wrap {
+    width: 92%;
+  }
+  .goods {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 12px;
+  }
+  .welcome {
+    padding: 26px 15px 16px;
+    background-position:
+      center,
+      55% center;
+    background-image:
+      linear-gradient(90deg, #103627ed, #10362733),
+      url(/images/community-handoff.webp);
+  }
+  .welcome h1 {
+    font-size: 10vw;
+  }
+  .welcome small {
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+  .rtitle h2 {
+    font-size: 26px;
+  }
+  .rtitle a {
+    margin-left: 0;
+  }
+  .goods h3,
+  .goods strong {
+    font-size: 15px;
+  }
+  .place {
+    font-size: 12px;
+  }
+  .favorite {
+    top: 6px;
+    right: 6px;
+  }
+  .picture {
+    aspect-ratio: 1;
+  }
+  .rail {
+    margin: 14px 0;
+  }
+  .panel h1 {
+    font-size: 34px;
+  }
+  .masthead nav {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .rtitle {
+    gap: 12px;
+  }
+  .welcome button {
+    padding: 8px 12px;
+  }
+}
+.rail button {
+  flex: none;
+  padding-inline: 12px;
+}
+.rail svg {
+  flex: none;
+}

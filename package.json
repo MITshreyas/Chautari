@@ -1,0 +1,20 @@
+{
+  "name": "chautari-marketplace",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "build": "esbuild src/app.jsx --bundle --minify --external:/images/* --outfile=app.js"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "version": "1.6.2",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "lucide-react": "^1.92.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
